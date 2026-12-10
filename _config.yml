@@ -19,6 +19,11 @@ author:
   github: "Vicent0205"
   twitter: "junteng88716710"
 
+include:
+  - .htaccess
+  - _pages
+  - files
+
 publication_category:
   preprints:
     title: "Preprints"
